@@ -1,0 +1,17 @@
+{
+    "location": "C:\\Users\\urooj\\AppData\\Local\\Temp\\PMD_temp_repo",
+    "stat_of_repository": {
+        "number_of_commits": 8990,
+        "avg_of_num_java_files": 526.5,
+        "avg_of_num_warnings": 899.0,
+        "estimated_total_warnings": 8082010.0
+    },
+    "stat_of_warnings": {
+        "AvoidDuplicateLiterals": 8100,
+        "AvoidCatchingGenericException": 530,
+        "EmptyCatchBlock": 170,
+        "SystemPrintln": 150,
+        "CloseResource": 20,
+        "AvoidPrintStackTrace": 20
+    }
+}

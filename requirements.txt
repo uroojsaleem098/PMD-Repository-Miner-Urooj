@@ -1,0 +1,4 @@
+# PMD Repository Miner - Requirements
+# Author: Urooj Saleem
+
+GitPython==3.1.43
